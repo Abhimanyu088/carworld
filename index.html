@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Car World</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1 class="title">Car World</h1>
+
+  <div class="container">
+    <!-- Enter Details -->
+    <div class="card">
+      <h3>Enter Details</h3>
+      <input type="text" placeholder="Car Brand" id="carBrand"><br>
+      <input type="text" placeholder="Price" id="price"><br>
+      <input type="text" placeholder="Key" id="key"><br>
+      <button class="store-btn">Store Records</button>
+    </div>
+
+    <!-- Retrieve Item -->
+    <div class="card">
+      <h3>Enter Key to Retrieve Item</h3>
+      <input type="text" placeholder="Key" id="retrieveKey"><br>
+      <button class="retrieve-btn">Retrieve Records</button>
+    </div>
+
+    <!-- Delete Item -->
+    <div class="card">
+      <h3>Enter Key to Delete Item</h3>
+      <input type="text" placeholder="Key" id="deleteKey"><br>
+      <button class="delete-btn">Remove Records</button>
+    </div>
+  </div>
+
+  <!-- Clear All Records -->
+  <div class="clear-section">
+    <button class="clear-btn">Clear All Records</button>
+  </div>
+
+</body>
+<script src="./script.js"></script>
+</html>
